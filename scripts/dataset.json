@@ -1,0 +1,135 @@
+{
+ "registryId": "research.TH.nail",
+ "datasetKey": "nail",
+ "datasetName": "CityMETER Nail Salon Thailand",
+ "nameTh": "ร้านทำเล็บ",
+ "masterTitle": "CityMETER Nail, Manicure & Pedicure Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "addressColumns": [
+  "address_raw"
+ ],
+ "listed": [
+  {
+   "source_observation_role": [
+    "eligible_source_listing"
+   ],
+   "operating_status": [
+    "source_listed"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "operating_status",
+  "source_observation_role"
+ ],
+ "segments": [
+  {
+   "key": "chain",
+   "th": "ร้านทำเล็บในศูนย์การค้าและเครือร้าน",
+   "short": "ในศูนย์ เครือร้าน",
+   "en": "Nail salons in malls and chains",
+   "shortEn": "Chains",
+   "when": [
+    {
+     "segment": [
+      "ร้านทำเล็บในห้าง / เครือร้าน"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "specialist",
+   "th": "ร้านทำเล็บเฉพาะทาง",
+   "short": "เฉพาะทาง",
+   "en": "Nail specialists",
+   "shortEn": "Specialists",
+   "when": [
+    {
+     "segment": [
+      "hotel concession/specialist nail and foot care",
+      "specialist boutique",
+      "specialist independent",
+      "specialist local multi-site",
+      "specialist nail and lash boutique",
+      "specialist nail and lash salon",
+      "ร้านทำเล็บและต่อขนตา"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mixed",
+   "th": "ซาลอนหลายบริการที่มีทำเล็บ",
+   "short": "ซาลอนหลายบริการ",
+   "en": "Multi-service salons with nails",
+   "shortEn": "Mixed",
+   "when": [
+    {
+     "segment": [
+      "independent hair salon and nail bar inside hotel",
+      "mixed hair/nail salon",
+      "mixed hair/nail/beauty salon",
+      "mixed local multi-site",
+      "mixed nail/beauty boutique",
+      "mixed nail/beauty studio",
+      "mixed nails/lashes/spa studio",
+      "nail salon / mixed lifestyle concept",
+      "spa with nail services",
+      "ซาลอนหลายบริการที่มีทำเล็บ",
+      "บริการกรูมมิ่งผู้ชายในกลุ่ม Take Care",
+      "ร้านทำเล็บ / ซาลอนที่มีบริการเล็บ"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "รายการอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "published_source_point_not_field_verified",
+   "source_point_recovered"
+  ],
+  "host": [
+   "host_venue_linked"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "host_venue_id",
+   "status": "host_join_status",
+   "ok": [
+    "source_named_host_unique_canonical_alias",
+    "exact_primary_consumer_host_unit",
+    "exact_named_host_via_07_and_RETAIL_VENUE_LINKS"
+   ]
+  }
+ ],
+ "personLabel": "ร้านทำเล็บ (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a nail salon a source lists — a brand's own page, a shopping centre's directory or a booking page — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อร้านทำเล็บที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
+ "countRuleEn": "One count per nail salon a source still lists, with a province; a salon under several brands is counted once, and held or historical listings are not counted.",
+ "limitations": [
+  "Listings are source observations (brands' own pages, shopping centres' directories and booking pages), not field-verified operating nail salons.",
+  "Coverage is what the research collected, not a census of every one of the nail salons in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}

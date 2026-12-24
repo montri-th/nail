@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-nail",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Nail Salon",
+  "repository": "https://github.com/montri-th/nail",
+  "liveUrl": "https://montri-th.github.io/nail/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/nail/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.nail",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "nail (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดร้านทำเล็บที่นี่ จะอยู่ข้างใคร — see which nail salon brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 99,
+      "review": 129,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-0009",
+        "CMN-TH-97C4FC0AAD",
+        "CMN-TH-X6FC536C3BF"
+      ],
+      "names": [
+        "อโศก–สุขุมวิท",
+        "คลองสาน–ไอคอนสยาม",
+        "ทองหล่อ"
+      ],
+      "brands": 15,
+      "totalBrands": 43,
+      "outlets": 15,
+      "totalOutlets": 99
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Nail, Manicure & Pedicure Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "74e315c0626ed45887fc43da6c95468388dc67f5caf935bb321a765307277808",
+      "exportedOn": "2026-12-24",
+      "rows": 228
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อร้านทำเล็บที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
+      "en": "One count per nail salon a source still lists, with a province; a salon under several brands is counted once, and held or historical listings are not counted."
+    },
+    "files": {
+      "data/shops.json": "7f8fb592db28c5513221f3bfe7f145d98184ecef95cdeedbb2106da66ceba1f0",
+      "data/neighborhoods.geojson": "30b575c87363889be3e382d573cced8d038017ab216fd3d913ae58218a4d04bb",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "7d7a88603966496e1dbc18bc6c364435a12a33aac3f1f846b62078899c53e137",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 228,
+      "listed": 99,
+      "review": {
+        "held": 115,
+        "historical": 11,
+        "no_province": 1,
+        "planned": 2
+      },
+      "listedPlaced": 44,
+      "placedBy": {
+        "venue": 37,
+        "host": 6,
+        "own": 1
+      },
+      "brands": 43,
+      "provinces": 12,
+      "venues": 59,
+      "neighbourhoods": 25,
+      "listedInNeighbourhoods": 35,
+      "segments": {
+        "chain": 61,
+        "mixed": 25,
+        "specialist": 13
+      }
+    },
+    "checkedRange": [
+      "2026-11-03",
+      "2026-11-07"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "population-age-15-59",
+    "kind": "pack",
+    "path": "../administrativearea/data/trend/population-pack/<CODE>.json",
+    "th": "คนอายุ 15–59 ปีในทะเบียน",
+    "en": "People aged 15–59 in the register",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (brands' own pages, shopping centres' directories and booking pages), not field-verified operating nail salons.",
+    "Coverage is what the research collected, not a census of every one of the nail salons in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}
