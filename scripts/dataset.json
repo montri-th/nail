@@ -16,6 +16,7 @@
  "addressColumns": [
   "address_raw"
  ],
+ "parent": "canonical_outlet_id",
  "listed": [
   {
    "source_observation_role": [
@@ -100,7 +101,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "published_source_point_not_field_verified",
    "source_point_recovered"
@@ -120,6 +120,19 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_found": "none",
+   "needs_decision": "unsettled"
+  },
+  "rolePattern": "(?:logo_role=|^)(brand_primary|shared_chain_banner)",
+  "roles": {
+   "brand_primary": "brand",
+   "shared_chain_banner": "shared_banner"
+  },
+  "darkPattern": "surface=dark(?![_a-z])"
+ },
  "personLabel": "ร้านทำเล็บ (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a nail salon a source lists — a brand's own page, a shopping centre's directory or a booking page — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อร้านทำเล็บที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ร้านที่ติดหลายป้ายนับครั้งเดียว ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
@@ -127,7 +140,7 @@
  "limitations": [
   "Listings are source observations (brands' own pages, shopping centres' directories and booking pages), not field-verified operating nail salons.",
   "Coverage is what the research collected, not a census of every one of the nail salons in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."

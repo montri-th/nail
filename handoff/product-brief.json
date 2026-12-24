@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-nail",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/nail",
   "liveUrl": "https://montri-th.github.io/nail/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/nail/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,37 +40,66 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
-      "listed": 99,
-      "review": 129,
-      "default": "listed"
-    }
+      "all": 228,
+      "listed": 100,
+      "review": 128,
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 228,
+    "passTheCountRule": 100,
+    "withoutAProvince": 26,
+    "outOfTotals": 1,
+    "positionNotVerified": 0
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
         "CMN-TH-0009",
-        "CMN-TH-97C4FC0AAD",
-        "CMN-TH-X6FC536C3BF"
+        "CMN-TH-0001",
+        "CMN-TH-X19C4E42927"
       ],
       "names": [
         "อโศก–สุขุมวิท",
-        "คลองสาน–ไอคอนสยาม",
-        "ทองหล่อ"
+        "สยาม",
+        "ราชประสงค์–ชิดลม"
       ],
-      "brands": 15,
-      "totalBrands": 43,
-      "outlets": 15,
-      "totalOutlets": 99
+      "brands": 19,
+      "totalBrands": 96,
+      "listings": 27,
+      "totalListings": 227
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Nail, Manicure & Pedicure Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "74e315c0626ed45887fc43da6c95468388dc67f5caf935bb321a765307277808",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "9f1db123f47d3df99ce61d07dd438e3d9bee86f024b8c8ca79df4e31791221b4",
+      "exportedOn": "2026-12-25",
       "rows": 228
     },
     "countRule": {
@@ -78,44 +107,56 @@
       "en": "One count per nail salon a source still lists, with a province; a salon under several brands is counted once, and held or historical listings are not counted."
     },
     "files": {
-      "data/shops.json": "7f8fb592db28c5513221f3bfe7f145d98184ecef95cdeedbb2106da66ceba1f0",
-      "data/neighborhoods.geojson": "30b575c87363889be3e382d573cced8d038017ab216fd3d913ae58218a4d04bb",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "7d7a88603966496e1dbc18bc6c364435a12a33aac3f1f846b62078899c53e137",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "93e539f3e92006d2863c5e5bb3f5c32bedc0a202bae36aa805ee97bb7bf4fc71",
+      "data/neighborhoods.geojson": "088b546659f5f1a66c1ebca37c24ace02d0adb27563a3ace9734ea0138f80903",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "d43f7f223202880e4586713b6c1fff4cf0e97a0bfeeebc1f2ea42260e3f55e75",
+      "data/brand-logos.json": "becb705cd6bf90d0d98750cfbb7bcf0574be4fe57bcd47abdeafac4766089656",
+      "data/venue-logos.json": "560fbf60eaf1c224c05687cc36bd2737ad8e9a20f7ccebed27615c5c4e65a6af",
+      "assets/brand-logos.svg": "ace001039a93514ca2f1aa59a983c5d356f77e8a2392f9d6336f9cedf84d7959",
+      "assets/venue-logos.svg": "0785ec64f8d28d49a8db22dd8d119601bcd2795abaa195d529b971dc0b34ca2b",
+      "assets/brand-logos-manifest.json": "a3f71615de48db2fcda072541009af7c044fccd69a263ea71854163e8ea41e8b"
     },
     "counts": {
       "records": 228,
-      "listed": 99,
+      "listed": 100,
+      "waiting": 128,
+      "withProvince": 202,
+      "outOfTotals": 1,
+      "placed": 102,
+      "placedBy": {
+        "venue": 92,
+        "host": 6,
+        "own": 4
+      },
+      "brands": 96,
+      "listedBrands": 43,
+      "provinces": 18,
+      "venues": 59,
+      "neighbourhoods": 25,
+      "inNeighbourhoods": 69,
+      "segments": {
+        "chain": 100,
+        "mixed": 28,
+        "other": 82,
+        "specialist": 17
+      },
       "review": {
         "held": 115,
         "historical": 11,
-        "no_province": 1,
         "planned": 2
-      },
-      "listedPlaced": 44,
-      "placedBy": {
-        "venue": 37,
-        "host": 6,
-        "own": 1
-      },
-      "brands": 43,
-      "provinces": 12,
-      "venues": 59,
-      "neighbourhoods": 25,
-      "listedInNeighbourhoods": 35,
-      "segments": {
-        "chain": 61,
-        "mixed": 25,
-        "specialist": 13
       }
+    },
+    "sourceLinksWithheld": {
+      "telephone": 6,
+      "line_id": 6,
+      "account_handle": 7
     },
     "checkedRange": [
       "2026-11-03",
       "2026-11-07"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population-age-15-59",
@@ -125,18 +166,37 @@
     "en": "People aged 15–59 in the register",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 96,
+      "withMark": 57,
+      "ownMark": 55,
+      "markOfAnotherParty": 2,
+      "notShown": {
+        "identity_not_settled": 3,
+        "no_file_in_register": 36
+      },
+      "spriteBytes": 372590
+    },
+    "venues": {
+      "withMark": 42,
+      "of": 59
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' own pages, shopping centres' directories and booking pages), not field-verified operating nail salons.",
     "Coverage is what the research collected, not a census of every one of the nail salons in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
