@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-nail",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/nail",
   "liveUrl": "https://montri-th.github.io/nail/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/nail/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -94,11 +94,73 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 109,
+    "passTheCountRule": 52,
+    "confirmedByTheReviewOfPublicTenantRosters": 6,
+    "onTheVenuesReferencePoint": 100,
+    "venues": 62
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        102,
+        109
+      ],
+      "listedInVenue": [
+        46,
+        52
+      ],
+      "venues": [
+        59,
+        62
+      ],
+      "noPoint": [
+        126,
+        118
+      ],
+      "listedNoPoint": [
+        56,
+        50
+      ],
+      "marks": [
+        57,
+        56
+      ],
+      "venueMarks": [
+        42,
+        45
+      ],
+      "inHoods": [
+        69,
+        73
+      ],
+      "hoods": [
+        25,
+        26
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 1,
+      "distributorsListOfDealers": 0
+    },
+    "marks": {
+      "marginLeftOut": 16,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 1
+    },
+    "byReview": 6
+  },
   "data": {
     "master": {
       "title": "CityMETER Nail, Manicure & Pedicure Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "9f1db123f47d3df99ce61d07dd438e3d9bee86f024b8c8ca79df4e31791221b4",
+      "exportSha256": "4fdd6132163b49ea7c1a2f7b033dc6c60ad9de861af7fce213e981c6473aa533",
       "exportedOn": "2026-12-25",
       "rows": 228
     },
@@ -107,15 +169,15 @@
       "en": "One count per nail salon a source still lists, with a province; a salon under several brands is counted once, and held or historical listings are not counted."
     },
     "files": {
-      "data/shops.json": "93e539f3e92006d2863c5e5bb3f5c32bedc0a202bae36aa805ee97bb7bf4fc71",
-      "data/neighborhoods.geojson": "088b546659f5f1a66c1ebca37c24ace02d0adb27563a3ace9734ea0138f80903",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "d43f7f223202880e4586713b6c1fff4cf0e97a0bfeeebc1f2ea42260e3f55e75",
-      "data/brand-logos.json": "becb705cd6bf90d0d98750cfbb7bcf0574be4fe57bcd47abdeafac4766089656",
-      "data/venue-logos.json": "560fbf60eaf1c224c05687cc36bd2737ad8e9a20f7ccebed27615c5c4e65a6af",
-      "assets/brand-logos.svg": "ace001039a93514ca2f1aa59a983c5d356f77e8a2392f9d6336f9cedf84d7959",
-      "assets/venue-logos.svg": "0785ec64f8d28d49a8db22dd8d119601bcd2795abaa195d529b971dc0b34ca2b",
-      "assets/brand-logos-manifest.json": "a3f71615de48db2fcda072541009af7c044fccd69a263ea71854163e8ea41e8b"
+      "data/shops.json": "d1deb0425e1a33fc6c8ea42d6629a2422ae1f89ef13e24b8c35a8c38abbc081e",
+      "data/neighborhoods.geojson": "e7ae1ada806d1af52b9c12a16201ff53a294b454d30b0bfbf0f02c31093b0e54",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "1a1cf2ec84f31f7ae9a006ada64c6eacf48c2fd25e0a76811902b1fa9bd9cd63",
+      "data/brand-logos.json": "24b78498e91dabe6481bc5361e9b0e446a8b793e87b7ec034775851aef0566e5",
+      "data/venue-logos.json": "b52fa1a625af6d62c7d12999e59cbc4b9f398bf6c0e47baa0000a047a2ca441a",
+      "assets/brand-logos.svg": "6b799ca37775f24c74cb6adf59efc3a4821db6ddcc540106930c2f7754159c38",
+      "assets/venue-logos.svg": "7e456d6332da657b8f902a98d7c7d3936558145b2d810ad734655834d3dafd2c",
+      "assets/brand-logos-manifest.json": "d7f7a44e34653812f10a143c8f899888db4204bf0536de98ff6adc399360c45c"
     },
     "counts": {
       "records": 228,
@@ -123,18 +185,18 @@
       "waiting": 128,
       "withProvince": 202,
       "outOfTotals": 1,
-      "placed": 102,
+      "placed": 110,
       "placedBy": {
-        "venue": 92,
+        "venue": 100,
         "host": 6,
         "own": 4
       },
       "brands": 96,
       "listedBrands": 43,
       "provinces": 18,
-      "venues": 59,
-      "neighbourhoods": 25,
-      "inNeighbourhoods": 69,
+      "venues": 62,
+      "neighbourhoods": 26,
+      "inNeighbourhoods": 73,
       "segments": {
         "chain": 100,
         "mixed": 28,
@@ -169,18 +231,20 @@
   "logos": {
     "brands": {
       "onPage": 96,
-      "withMark": 57,
-      "ownMark": 55,
+      "withMark": 56,
+      "ownMark": 54,
       "markOfAnotherParty": 2,
       "notShown": {
         "identity_not_settled": 3,
-        "no_file_in_register": 36
+        "no_file_in_register": 36,
+        "picture_shows_contact": 1
       },
-      "spriteBytes": 372590
+      "marginLeftOut": 16,
+      "spriteBytes": 386449
     },
     "venues": {
-      "withMark": 42,
-      "of": 59
+      "withMark": 45,
+      "of": 62
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },

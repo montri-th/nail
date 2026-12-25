@@ -17,6 +17,7 @@
   "address_raw"
  ],
  "parent": "canonical_outlet_id",
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "source_observation_role": [
@@ -116,7 +117,9 @@
    "ok": [
     "source_named_host_unique_canonical_alias",
     "exact_primary_consumer_host_unit",
-    "exact_named_host_via_07_and_RETAIL_VENUE_LINKS"
+    "exact_named_host_via_07_and_RETAIL_VENUE_LINKS",
+    "exact_official_host_retail_directory_floor",
+    "candidate_confirmed_by_citymeter_review"
    ]
   }
  ],
@@ -131,7 +134,10 @@
    "brand_primary": "brand",
    "shared_chain_banner": "shared_banner"
   },
-  "darkPattern": "surface=dark(?![_a-z])"
+  "darkPattern": "surface=dark(?![_a-z])",
+  "pictureShowsContact": [
+   "77e8b3d5b0977bef6dcb26b0e511cb3ca9f7b68e4773ecfa6df039020bb3da1a"
+  ]
  },
  "personLabel": "ร้านทำเล็บ (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a nail salon a source lists — a brand's own page, a shopping centre's directory or a booking page — not a field-verified shopfront",
