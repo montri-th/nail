@@ -324,6 +324,7 @@ export default {
     "ร้านทำเล็บ": "Nail salons",
   },
   patterns: [
+    [new RegExp(`^พบ ${n} รายการ ${n} แบรนด์$`), '$1 listings, $2 brands found'],
     // titles and the map aha
     [/^ร้านทำเล็บ (.+)$/, (m, t) => { const p = t.part(m[1]); return p == null ? null : `Nail salons ${p}`; }],
     [/^ของแบรนด์อยู่ใน ([\d,]+) ย่านนี้$/, 'of brands are in these $1 neighbourhoods'],
@@ -413,7 +414,6 @@ export default {
     [/^โลโก้ (.+) ใช้แทนโลโก้ของ (.+)$/, (m, t) => `${t.name(m[1])} logo, standing in for the ${t.name(m[2])} logo`],
     [/^โลโก้ (.+)$/, (m, t) => `${t.name(m[1])} logo`],
     [/^เลือก (.+)$/, (m, t) => { const s = t.text(m[1]); return s == null ? null : `Selected ${s}`; }],
-    [new RegExp(`^พบ ${n} รายการ ${n} แบรนด์$`), '$1 listings, $2 brands found'],
     [/^จังหวัด(.+)$/, (m, t) => `Province ${t.name(m[1])}`],
     // pins and map status
     // a brand of a district or subdistrict (js/area-panel.js): its own name beside English figures
